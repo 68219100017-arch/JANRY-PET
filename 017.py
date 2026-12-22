@@ -1,4 +1,4 @@
-!pip install streamlit
+%pip install streamlit
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile 017.py
