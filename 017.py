@@ -76,5 +76,3 @@
 # 
 #     st.success(f"ยอดชำระ{total:,}บาท")
 # st.caption("♡🐾JANRY PET TOWN")
-
-files.download("017.py")
